@@ -1,0 +1,6 @@
+House ID,Square Feet (x1​),Bedrooms (x2​),Age of House (x3​),Neighborhood (x4​),Price (y)
+1,2500,3,10,Suburban,"400000"
+2,1800,2,15,City Center,"350000"
+3,2400,3,2,Suburban,"450000"
+4,3000,4,20,Rural,"380000"
+5,1500,2,30,City Center,"310000"
